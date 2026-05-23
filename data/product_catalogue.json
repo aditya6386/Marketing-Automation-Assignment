@@ -1,0 +1,1835 @@
+[
+  {
+    "sku": "ZUV-FLO-001",
+    "name": "Velvet Bouquet",
+    "category": "flowers",
+    "price_aed": 950.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-002",
+    "name": "Opulent Arrangement",
+    "category": "flowers",
+    "price_aed": 950.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-003",
+    "name": "Velvet Red Roses",
+    "category": "flowers",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-004",
+    "name": "Velvet Arrangement",
+    "category": "flowers",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-005",
+    "name": "Royal Red Roses",
+    "category": "flowers",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-006",
+    "name": "Infinity Arrangement",
+    "category": "flowers",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-007",
+    "name": "Royal Arrangement",
+    "category": "flowers",
+    "price_aed": 950.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-008",
+    "name": "Majestic Arrangement",
+    "category": "flowers",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": false
+  },
+  {
+    "sku": "ZUV-FLO-009",
+    "name": "Emirati Bouquet",
+    "category": "flowers",
+    "price_aed": 150.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-010",
+    "name": "Emirati Orchids",
+    "category": "flowers",
+    "price_aed": 650.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-011",
+    "name": "Royal Lilies",
+    "category": "flowers",
+    "price_aed": 650.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-012",
+    "name": "Infinity Bouquet",
+    "category": "flowers",
+    "price_aed": 650.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-013",
+    "name": "Emirati Red Roses",
+    "category": "flowers",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-014",
+    "name": "Royal Arrangement",
+    "category": "flowers",
+    "price_aed": 350.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": false
+  },
+  {
+    "sku": "ZUV-FLO-015",
+    "name": "Opulent Bouquet",
+    "category": "flowers",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-016",
+    "name": "Emirati Arrangement",
+    "category": "flowers",
+    "price_aed": 350.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-FLO-017",
+    "name": "Majestic Bouquet",
+    "category": "flowers",
+    "price_aed": 650.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "womens_day",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-018",
+    "name": "Saffron Velvet Cheesecake",
+    "category": "cakes",
+    "price_aed": 180.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-019",
+    "name": "Decadent Cheesecake",
+    "category": "cakes",
+    "price_aed": 240.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-020",
+    "name": "Signature Gold Fudge Cake",
+    "category": "cakes",
+    "price_aed": 320.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-021",
+    "name": "Decadent Fudge Cake",
+    "category": "cakes",
+    "price_aed": 180.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-022",
+    "name": "Salted Caramel Cheesecake",
+    "category": "cakes",
+    "price_aed": 240.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-023",
+    "name": "Saffron Velvet Fudge Cake",
+    "category": "cakes",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-024",
+    "name": "Belgian Chocolate Gateau",
+    "category": "cakes",
+    "price_aed": 120.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-025",
+    "name": "Belgian Chocolate Gateau",
+    "category": "cakes",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-026",
+    "name": "Salted Caramel Fudge Cake",
+    "category": "cakes",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-027",
+    "name": "Decadent Fudge Cake",
+    "category": "cakes",
+    "price_aed": 240.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-028",
+    "name": "Salted Caramel Gourmet Cake",
+    "category": "cakes",
+    "price_aed": 240.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-029",
+    "name": "Signature Gold Fudge Cake",
+    "category": "cakes",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-030",
+    "name": "Saffron Velvet Gourmet Cake",
+    "category": "cakes",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-031",
+    "name": "Pistachio Rose Cheesecake",
+    "category": "cakes",
+    "price_aed": 120.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-032",
+    "name": "Decadent Gateau",
+    "category": "cakes",
+    "price_aed": 120.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-033",
+    "name": "Decadent Gateau",
+    "category": "cakes",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CAK-034",
+    "name": "Belgian Chocolate Cheesecake",
+    "category": "cakes",
+    "price_aed": 240.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "eid",
+      "christmas"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-035",
+    "name": "Dark Ganache Collection",
+    "category": "chocolates",
+    "price_aed": 90.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-036",
+    "name": "Dark Ganache Gift Box",
+    "category": "chocolates",
+    "price_aed": 500.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-037",
+    "name": "Swiss Praline Gift Box",
+    "category": "chocolates",
+    "price_aed": 90.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-038",
+    "name": "Ruby Cocoa Gift Box",
+    "category": "chocolates",
+    "price_aed": 500.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-039",
+    "name": "Dark Ganache Selection Platter",
+    "category": "chocolates",
+    "price_aed": 350.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-040",
+    "name": "Artisanal Truffle Gift Box",
+    "category": "chocolates",
+    "price_aed": 350.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-041",
+    "name": "Artisanal Truffle Selection Platter",
+    "category": "chocolates",
+    "price_aed": 90.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-042",
+    "name": "Artisanal Truffle Gift Box",
+    "category": "chocolates",
+    "price_aed": 150.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-043",
+    "name": "Gold Dust Collection",
+    "category": "chocolates",
+    "price_aed": 150.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-044",
+    "name": "Dark Ganache Gift Box",
+    "category": "chocolates",
+    "price_aed": 90.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-045",
+    "name": "Artisanal Truffle Gift Box",
+    "category": "chocolates",
+    "price_aed": 150.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-046",
+    "name": "Artisanal Truffle Gift Box",
+    "category": "chocolates",
+    "price_aed": 350.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-047",
+    "name": "Ruby Cocoa Collection",
+    "category": "chocolates",
+    "price_aed": 350.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-048",
+    "name": "Ruby Cocoa Gift Box",
+    "category": "chocolates",
+    "price_aed": 150.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-049",
+    "name": "Dark Ganache Gift Box",
+    "category": "chocolates",
+    "price_aed": 220.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-050",
+    "name": "Dark Ganache Selection Platter",
+    "category": "chocolates",
+    "price_aed": 150.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-CHO-051",
+    "name": "Swiss Praline Gift Box",
+    "category": "chocolates",
+    "price_aed": 500.0,
+    "occasion_tags": [
+      "birthday",
+      "eid",
+      "christmas",
+      "valentines"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-052",
+    "name": "Arabian Night Hamper",
+    "category": "hampers",
+    "price_aed": 1490.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-053",
+    "name": "Arabian Night Gift Chest",
+    "category": "hampers",
+    "price_aed": 1490.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-054",
+    "name": "Zuvees Select Gift Chest",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-055",
+    "name": "Premium Gourmet Basket",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-056",
+    "name": "Executive Gift Chest",
+    "category": "hampers",
+    "price_aed": 390.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-057",
+    "name": "Premium Gourmet Hamper",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-058",
+    "name": "Grand Eid Basket",
+    "category": "hampers",
+    "price_aed": 1490.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": false
+  },
+  {
+    "sku": "ZUV-HAM-059",
+    "name": "Zuvees Select Gift Chest",
+    "category": "hampers",
+    "price_aed": 390.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-060",
+    "name": "Luxury Celebration Hamper",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-061",
+    "name": "Executive Hamper",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-062",
+    "name": "Zuvees Select Gift Chest",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-063",
+    "name": "Luxury Celebration Hamper",
+    "category": "hampers",
+    "price_aed": 990.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-064",
+    "name": "Grand Eid Gift Chest",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-065",
+    "name": "Executive Hamper",
+    "category": "hampers",
+    "price_aed": 390.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": false
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-066",
+    "name": "Grand Eid Gift Chest",
+    "category": "hampers",
+    "price_aed": 390.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-HAM-067",
+    "name": "Grand Eid Hamper",
+    "category": "hampers",
+    "price_aed": 750.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": false
+  },
+  {
+    "sku": "ZUV-HAM-068",
+    "name": "Luxury Celebration Basket",
+    "category": "hampers",
+    "price_aed": 550.0,
+    "occasion_tags": [
+      "eid",
+      "christmas",
+      "anniversary",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-069",
+    "name": "Royal Sandalwood Extract",
+    "category": "perfumes",
+    "price_aed": 890.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-070",
+    "name": "Ambra Sultan Eau de Parfum",
+    "category": "perfumes",
+    "price_aed": 380.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-071",
+    "name": "Oud Majestic Eau de Parfum",
+    "category": "perfumes",
+    "price_aed": 490.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-072",
+    "name": "Rose Incense Attar Collection",
+    "category": "perfumes",
+    "price_aed": 380.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-073",
+    "name": "Oud Majestic Extract",
+    "category": "perfumes",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-074",
+    "name": "Ambra Sultan Eau de Parfum",
+    "category": "perfumes",
+    "price_aed": 650.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-075",
+    "name": "Ambra Sultan Eau de Parfum",
+    "category": "perfumes",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-076",
+    "name": "Rose Incense Extract",
+    "category": "perfumes",
+    "price_aed": 490.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-077",
+    "name": "Musk Jasmine Extract",
+    "category": "perfumes",
+    "price_aed": 890.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-078",
+    "name": "Royal Sandalwood Extract",
+    "category": "perfumes",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-079",
+    "name": "Musk Jasmine Eau de Parfum",
+    "category": "perfumes",
+    "price_aed": 890.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": false
+  },
+  {
+    "sku": "ZUV-PER-080",
+    "name": "Musk Jasmine Eau de Parfum",
+    "category": "perfumes",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-081",
+    "name": "Musk Jasmine Attar Collection",
+    "category": "perfumes",
+    "price_aed": 490.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-082",
+    "name": "Royal Sandalwood Eau de Parfum",
+    "category": "perfumes",
+    "price_aed": 650.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-083",
+    "name": "Ambra Sultan Extract",
+    "category": "perfumes",
+    "price_aed": 250.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-PER-084",
+    "name": "Oud Majestic Attar Collection",
+    "category": "perfumes",
+    "price_aed": 890.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-085",
+    "name": "Zuvees Lux Perfume & Flowers",
+    "category": "combos",
+    "price_aed": 590.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-086",
+    "name": "Zuvees Eid Indulgence",
+    "category": "combos",
+    "price_aed": 1190.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-087",
+    "name": "Zuvees Royal Rose & Cake",
+    "category": "combos",
+    "price_aed": 590.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-088",
+    "name": "Zuvees Ultimate Romance Box",
+    "category": "combos",
+    "price_aed": 590.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-089",
+    "name": "Zuvees Eid Indulgence",
+    "category": "combos",
+    "price_aed": 1190.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-090",
+    "name": "Zuvees Ultimate Romance Box",
+    "category": "combos",
+    "price_aed": 790.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-091",
+    "name": "Zuvees Lux Perfume & Flowers",
+    "category": "combos",
+    "price_aed": 1190.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-092",
+    "name": "Zuvees Ultimate Romance Box",
+    "category": "combos",
+    "price_aed": 1190.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-093",
+    "name": "Zuvees Eid Indulgence",
+    "category": "combos",
+    "price_aed": 590.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-094",
+    "name": "Zuvees Eid Indulgence",
+    "category": "combos",
+    "price_aed": 790.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-095",
+    "name": "Zuvees Lux Perfume & Flowers",
+    "category": "combos",
+    "price_aed": 1190.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-096",
+    "name": "Zuvees Lux Perfume & Flowers",
+    "category": "combos",
+    "price_aed": 290.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-097",
+    "name": "Zuvees Eid Indulgence",
+    "category": "combos",
+    "price_aed": 290.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-098",
+    "name": "Zuvees Lux Perfume & Flowers",
+    "category": "combos",
+    "price_aed": 590.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-099",
+    "name": "Zuvees Lux Perfume & Flowers",
+    "category": "combos",
+    "price_aed": 450.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  },
+  {
+    "sku": "ZUV-COM-100",
+    "name": "Zuvees Lux Perfume & Flowers",
+    "category": "combos",
+    "price_aed": 790.0,
+    "occasion_tags": [
+      "birthday",
+      "anniversary",
+      "valentines",
+      "eid",
+      "mothers_day"
+    ],
+    "cultural_flags": {
+      "alcohol_free": true,
+      "halal": true,
+      "vegan": true
+    },
+    "available": true
+  }
+]

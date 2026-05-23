@@ -1,0 +1,2024 @@
+[
+  {
+    "send_id": "e30b86f9-8abc-4ddf-8100-484c2850f05a",
+    "customer_id": "CUST-001",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-27T15:15:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming anniversary unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Fatima",
+          "Self",
+          "Decadent Fudge Cake"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Fatima's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "cfcb11ee-213e-4e24-8a5c-6b3cfc646973",
+    "customer_id": "CUST-001",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-31T15:15:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming anniversary unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Fatima",
+          "Manager",
+          "Salted Caramel Fudge Cake"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Fatima's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "46e36c9a-23f1-410b-90d4-0f6c3f9b4a65",
+    "customer_id": "CUST-001",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-06-14T15:15:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "high",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming birthday unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Fatima",
+          "Self",
+          "Belgian Chocolate Gateau"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Fatima's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "eb13a794-73aa-4630-b7cf-cde71a639b6f",
+    "customer_id": "CUST-002",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-28T05:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Alexander,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your colleague, Bob, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Emirati Arrangement, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Alexander's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "13eb6262-dd1b-4473-8635-1b580b34a71b",
+    "customer_id": "CUST-003",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Yasmin",
+          "Elena",
+          "Pistachio Rose Cheesecake"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Yasmin's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "20510cc6-eaf1-4543-9f00-68b32f3789d8",
+    "customer_id": "CUST-005",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Sarah",
+          "Amit",
+          "Arabian Night Hamper"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Sarah's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "c7494639-ae3a-4f52-98fc-984a3cb6cbfd",
+    "customer_id": "CUST-006",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming birthday unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Omar",
+          "David",
+          "Zuvees Lux Perfume & Flowers"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Omar's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "0d5d1c35-8474-4203-b49d-2eeae59bd2d6",
+    "customer_id": "CUST-006",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-06-03T14:15:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming anniversary unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Omar",
+          "Self",
+          "Executive Hamper"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Omar's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "65442168-8904-4076-9ecf-a154a03d46f9",
+    "customer_id": "CUST-007",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Amira,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your spouse, Habibi, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Emirati Orchids, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Amira's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "93550148-36cf-4bc0-aab9-0ff347d0ae90",
+    "customer_id": "CUST-007",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-05T13:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Amira,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your friend, Amit, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Zuvees Lux Perfume & Flowers, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Amira's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "a4751f1c-7b65-4a6d-8b74-9f2e30aea506",
+    "customer_id": "CUST-008",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Faisal",
+          "Mom",
+          "Zuvees Lux Perfume & Flowers"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Faisal's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "46793cef-696f-4931-b79c-60241b1864c4",
+    "customer_id": "CUST-008",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-15T07:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Self's Special Day",
+        "body": "Dear Faisal,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your self, Self, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Dark Ganache Collection, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Faisal's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "6873e55d-37e7-4bde-98bd-9dd36ca79a32",
+    "customer_id": "CUST-010",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Amit",
+          "Yasmin",
+          "Musk Jasmine Attar Collection"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Amit's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "f54c5d94-50e1-4228-8102-77664c9bbab6",
+    "customer_id": "CUST-010",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "low",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Amit",
+          "Omar",
+          "Premium Gourmet Hamper"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Amit's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "820cf77a-61a3-4b6f-8552-2e3f89247975",
+    "customer_id": "CUST-011",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-27T12:15:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming anniversary unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Lucy",
+          "Self",
+          "Velvet Red Roses"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Lucy's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "042c2131-8795-42f0-8be5-44cebfa2cb66",
+    "customer_id": "CUST-013",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Sophia",
+          "Mother",
+          "Executive Hamper"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Sophia's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "a737da94-14cf-4ba4-9ab6-ba772d3554a4",
+    "customer_id": "CUST-013",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-10T04:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Sophia,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your spouse, John, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Opulent Arrangement, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Sophia's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "16abed00-15c9-4c9c-bdef-10b399f261af",
+    "customer_id": "CUST-014",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-29T15:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Noah,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your friend, Amit, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Royal Arrangement, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Noah's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "50353627-0b02-4516-9650-3441eb1b26ee",
+    "customer_id": "CUST-015",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-29T16:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Make Boss's Birthday Truly Majestic",
+        "body": "Dear Leo,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your colleague, Boss, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Infinity Arrangement, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Leo's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": false,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "058bdc7b-2653-4541-b361-540f438dd0ea",
+    "customer_id": "CUST-015",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-01T16:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Make Leo's Birthday Truly Majestic",
+        "body": "Dear Leo,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your child, Leo, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Royal Lilies, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Leo's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": false,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "ee259091-e623-44ad-a668-d54990b8c679",
+    "customer_id": "CUST-017",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-01T10:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "A Celebration of Enduring Love",
+        "body": "Dear Tariq,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your colleague, Alice, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Decadent Cheesecake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Tariq's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "a4525719-fb6b-4baa-9db7-887f03161756",
+    "customer_id": "CUST-017",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-07T10:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Make Emma's Birthday Truly Majestic",
+        "body": "Dear Tariq,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your spouse, Emma, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Zuvees Ultimate Romance Box, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Tariq's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "ff1591c7-3817-480d-8c36-8b02deabf846",
+    "customer_id": "CUST-017",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-14T10:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "A Celebration of Enduring Love",
+        "body": "Dear Tariq,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your sibling, Zayn, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Signature Gold Fudge Cake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Tariq's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "54f67b49-ff5e-468d-82db-6d0b35f21dfb",
+    "customer_id": "CUST-018",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Mariam",
+          "Amit",
+          "Signature Gold Fudge Cake"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Mariam's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "88238363-9e5a-4a1d-94ea-be1e45546102",
+    "customer_id": "CUST-018",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Mariam",
+          "Zayn",
+          "Swiss Praline Gift Box"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Mariam's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "344de050-a42f-4259-b05b-79e609ed9722",
+    "customer_id": "CUST-019",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-28T05:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Make Emma's Birthday Truly Majestic",
+        "body": "Dear Zahra,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your spouse, Emma, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Zuvees Ultimate Romance Box, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Zahra's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "c90f5ea6-8ecd-4bae-9e27-bb0f9b3f5f7a",
+    "customer_id": "CUST-019",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-11T05:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Zahra,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your sibling, Zayn, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Ambra Sultan Eau de Parfum, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Zahra's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "daeb6cae-0258-4d61-95aa-6e6d42210a82",
+    "customer_id": "CUST-020",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "low",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Youssef",
+          "Mother",
+          "Zuvees Ultimate Romance Box"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Youssef's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "2c160cb8-c279-42cd-872a-45318db269b7",
+    "customer_id": "CUST-020",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-06-11T10:15:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Youssef",
+          "Amit",
+          "Salted Caramel Fudge Cake"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Youssef's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "b8d4d7ed-99ff-46f7-8772-dd979654697c",
+    "customer_id": "CUST-021",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-30T12:15:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming anniversary unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Layla",
+          "Zayn",
+          "Musk Jasmine Eau de Parfum"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Layla's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "516abd55-dd99-4d1a-8f06-0cb97746f08c",
+    "customer_id": "CUST-022",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-13T04:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "A Celebration of Enduring Love",
+        "body": "Dear Mustafa,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your friend, Omar, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Oud Majestic Eau de Parfum, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Mustafa's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "54f34870-166e-4edb-a3d0-e60ab02341bd",
+    "customer_id": "CUST-022",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-20T04:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Bob's Special Day",
+        "body": "Dear Mustafa,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your colleague, Bob, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Signature Gold Fudge Cake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Mustafa's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "43b1b0f8-f337-44a4-b07d-a3125d726147",
+    "customer_id": "CUST-023",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Nour",
+          "Brother",
+          "Zuvees Eid Indulgence"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Nour's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "998c7f0c-64f0-4601-8aad-905f90a0361f",
+    "customer_id": "CUST-023",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-06-19T13:15:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Nour",
+          "Mama",
+          "Zuvees Select Gift Chest"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Nour's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "61a10044-5ff3-4689-b763-a7eae242cbe7",
+    "customer_id": "CUST-025",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Reem,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your sibling, Sister, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Belgian Chocolate Gateau, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Reem's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "6cd9a3a7-f0ab-4b03-9194-e1b70a736df1",
+    "customer_id": "CUST-025",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-31T17:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Make Sister's Birthday Truly Majestic",
+        "body": "Dear Reem,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your sibling, Sister, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Decadent Gateau, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Reem's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "dfa915e9-5185-45ea-bde0-0d6e660e9429",
+    "customer_id": "CUST-025",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-18T17:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Reem,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your child, Leo, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Salted Caramel Fudge Cake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Reem's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "76a0df83-e519-4cf8-8ca8-8bd782273b58",
+    "customer_id": "CUST-025",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-19T17:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Lucy's Special Day",
+        "body": "Dear Reem,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your friend, Lucy, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Artisanal Truffle Gift Box, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Reem's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "d1768a0f-2693-4d18-929d-dd7a959e1ebd",
+    "customer_id": "CUST-027",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-28T16:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Self's Special Day",
+        "body": "Dear Salma,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your self, Self, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Velvet Arrangement, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Salma's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "ea2a789f-2c7c-42b9-9093-6ad71ccdf43a",
+    "customer_id": "CUST-028",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Khaled",
+          "Mother",
+          "Zuvees Lux Perfume & Flowers"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Khaled's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "e070a4c6-f6f4-4d49-9cea-a63aa46c179b",
+    "customer_id": "CUST-028",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "low",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Khaled",
+          "Elena",
+          "Salted Caramel Fudge Cake"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Khaled's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "da71b136-d227-4630-9bbb-c0a93cb5f14a",
+    "customer_id": "CUST-030",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-28T05:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "A Celebration of Enduring Love",
+        "body": "Dear Rashed,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your mother, Mama, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Premium Gourmet Basket, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Rashed's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "71459e1c-3686-4718-9902-3ce8e50a945e",
+    "customer_id": "CUST-030",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-29T05:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Make Bob's Birthday Truly Majestic",
+        "body": "Dear Rashed,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your colleague, Bob, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Velvet Arrangement, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Rashed's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "8558a3e9-4a36-4bf8-bf2b-cb55a21bd118",
+    "customer_id": "CUST-030",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-01T05:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Make Emma's Birthday Truly Majestic",
+        "body": "Dear Rashed,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your spouse, Emma, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Ambra Sultan Eau de Parfum, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Rashed's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "9444e51f-2c30-40d3-b8a9-a02b0f8643d9",
+    "customer_id": "CUST-030",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-15T05:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "A Celebration of Enduring Love",
+        "body": "Dear Rashed,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your friend, Omar, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Salted Caramel Cheesecake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Rashed's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "76b49008-8e7a-4da8-8d3b-c29028b17c36",
+    "customer_id": "CUST-031",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-29T14:15:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming anniversary unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Shamma",
+          "Sarah",
+          "Velvet Red Roses"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Shamma's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "306e34a0-3f69-499f-84f2-ce2c7dab55ca",
+    "customer_id": "CUST-031",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-06-20T14:15:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming birthday unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Shamma",
+          "Manager",
+          "Zuvees Ultimate Romance Box"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Shamma's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "f8cb9550-e2b2-40fc-ac95-1ac48faff627",
+    "customer_id": "CUST-032",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-29T16:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "A Celebration of Enduring Love",
+        "body": "Dear Zayed,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your friend, Faisal, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Grand Eid Gift Chest, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Zayed's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "5e7292c9-7bde-4224-8d6f-a2ad2b03ddd7",
+    "customer_id": "CUST-032",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-30T16:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Make Mother's Birthday Truly Majestic",
+        "body": "Dear Zayed,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your mother, Mother, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Zuvees Eid Indulgence, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Zayed's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "bfb595dc-88d5-4182-82df-fbcd8c672df8",
+    "customer_id": "CUST-033",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T04:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Latifa",
+          "Sister",
+          "Belgian Chocolate Gateau"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Latifa's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "657d2e08-1777-42b3-960b-449eb42fca7b",
+    "customer_id": "CUST-034",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-14T05:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Maktoum,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your self, Self, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Zuvees Lux Perfume & Flowers, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Maktoum's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "5f9e2fdf-1428-41b5-bce3-64b0961eb728",
+    "customer_id": "CUST-035",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-27T10:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Amit's Special Day",
+        "body": "Dear Hessa,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your friend, Amit, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Decadent Cheesecake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Hessa's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "b716563e-1a5b-49fb-ae24-b5176b41dc0b",
+    "customer_id": "CUST-035",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-31T10:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Hessa,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your friend, Amit, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Salted Caramel Cheesecake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Hessa's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "0e0b08a0-d299-40ea-8c3e-fd8c0a559a6b",
+    "customer_id": "CUST-035",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-02T10:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Hessa,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your sibling, Zayn, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Pistachio Rose Cheesecake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Hessa's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "c65c2832-071d-4c05-9452-0318fe06a2b5",
+    "customer_id": "CUST-035",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-01T10:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Make Habibi's Birthday Truly Majestic",
+        "body": "Dear Hessa,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your spouse, Habibi, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Ambra Sultan Eau de Parfum, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Hessa's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "0680ba07-b22f-442d-af66-7259588ff824",
+    "customer_id": "CUST-037",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-29T16:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Make Sister's Birthday Truly Majestic",
+        "body": "Dear Sultan,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your sibling, Sister, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Decadent Gateau, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Sultan's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "2d93da0e-7503-4e9a-ba94-7050e1d87f37",
+    "customer_id": "CUST-037",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-30T16:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Sultan,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your colleague, Boss, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Saffron Velvet Cheesecake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Sultan's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "f21f9b8e-4246-43d2-90d0-6055b6357dfe",
+    "customer_id": "CUST-038",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T07:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Saeed",
+          "Mom",
+          "Musk Jasmine Eau de Parfum"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Saeed's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "59ba63c8-d6ae-48ae-95b8-d124297c4d0d",
+    "customer_id": "CUST-038",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T07:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Saeed",
+          "Lucy",
+          "Royal Sandalwood Eau de Parfum"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Saeed's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "0d4cdd54-51be-406c-8683-acaf1d571eee",
+    "customer_id": "CUST-038",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-06T13:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Make Self's Birthday Truly Majestic",
+        "body": "Dear Saeed,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your self, Self, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Ambra Sultan Eau de Parfum, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Saeed's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "43f18f47-4600-448c-a358-73c39231e9f9",
+    "customer_id": "CUST-040",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-27T08:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Sister's Special Day",
+        "body": "Dear Meera,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your sibling, Sister, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Ambra Sultan Eau de Parfum, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Meera's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "d0ecb526-6320-479b-9b53-bb1091700057",
+    "customer_id": "CUST-042",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-27T09:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Ayesha,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your self, Self, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Decadent Gateau, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Ayesha's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "8ff086b7-a57f-4904-b6e1-eac2acc36014",
+    "customer_id": "CUST-042",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-10T09:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Self's Special Day",
+        "body": "Dear Ayesha,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your self, Self, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Salted Caramel Fudge Cake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Ayesha's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "70f44e46-3a3e-48ef-a965-944a5554cde3",
+    "customer_id": "CUST-043",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T07:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Majid",
+          "Mama",
+          "Executive Hamper"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Majid's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "2afebd84-1e2a-4f7c-a752-31bf18730d36",
+    "customer_id": "CUST-043",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-05-26T07:30:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "medium",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Majid",
+          "Sister",
+          "Decadent Fudge Cake"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Majid's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "2cc49a27-1c72-4447-99e6-4e663f27e1e6",
+    "customer_id": "CUST-043",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-06-07T17:15:00+00:00",
+    "occasion": "eid",
+    "confidence_score": "low",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Dear {{1}}, celebrate this blessed Eid al-Adha with those who matter most. We highly recommend sending our signature {{3}} to {{2}}, hand-delivered across the UAE. Reply STOP to opt out.",
+        "variables": [
+          "Majid",
+          "Amit",
+          "Oud Majestic Eau de Parfum"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Majid's eid due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "2eae6e98-a1aa-4cfe-9909-28bce21ee007",
+    "customer_id": "CUST-045",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-28T21:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Sister's Special Day",
+        "body": "Dear Butti,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your sibling, Sister, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Opulent Bouquet, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Butti's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "115d5af7-0fa7-4cf5-9ef3-0ddd6aaac024",
+    "customer_id": "CUST-045",
+    "channel": "email",
+    "scheduled_send_time": "2026-05-28T21:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Curated Elegance for Emma's Special Day",
+        "body": "Dear Butti,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your spouse, Emma, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Emirati Orchids, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Butti's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "d00bcd5b-5909-420c-8a90-11cc2845a333",
+    "customer_id": "CUST-045",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-01T21:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "medium",
+    "message": {
+      "email": {
+        "subject": "Make Lucy's Birthday Truly Majestic",
+        "body": "Dear Butti,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your friend, Lucy, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Salted Caramel Gourmet Cake, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Butti's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "da314d4b-6ebe-4402-b8c3-d805399bfb40",
+    "customer_id": "CUST-045",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-01T21:30:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "low",
+    "message": {
+      "email": {
+        "subject": "Honoring Your Beautiful Journey Together",
+        "body": "Dear Butti,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming anniversary for your mother, Mom, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Royal Sandalwood Extract, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Butti's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 2,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "bb01d47c-1f17-4648-93c3-f58e8809acd9",
+    "customer_id": "CUST-045",
+    "channel": "email",
+    "scheduled_send_time": "2026-06-11T21:30:00+00:00",
+    "occasion": "birthday",
+    "confidence_score": "high",
+    "message": {
+      "email": {
+        "subject": "Make Self's Birthday Truly Majestic",
+        "body": "Dear Butti,\n\nLife's most beautiful chapters are written through the gifts of appreciation we share. As the upcoming birthday for your self, Self, approaches, we are delighted to help you orchestrate the perfect gesture. We suggest our highly desired Artisanal Truffle Gift Box, handcrafted by our master artisans to deliver absolute joy. With Zuvees' premium real-time delivery and video approval, your heartfelt wishes arrive beautifully.\n\nWarmest regards,\nThe Zuvees Concierge"
+      },
+      "whatsapp": null,
+      "push": null
+    },
+    "reasoning": "Scheduled email for Butti's birthday due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  },
+  {
+    "send_id": "9d24cb0b-1c0e-47f8-9844-527064c933c4",
+    "customer_id": "CUST-046",
+    "channel": "whatsapp",
+    "scheduled_send_time": "2026-06-09T00:15:00+00:00",
+    "occasion": "anniversary",
+    "confidence_score": "high",
+    "message": {
+      "email": null,
+      "whatsapp": {
+        "template_body": "Hello {{1}}, make your {{2}}'s upcoming anniversary unforgettable. Send our beautiful {{3}}, featuring premium curation and live delivery tracking. Reply STOP to opt out.",
+        "variables": [
+          "Salim",
+          "Self",
+          "Velvet Arrangement"
+        ],
+        "has_opt_out_footer": true
+      },
+      "push": null
+    },
+    "reasoning": "Scheduled whatsapp for Salim's anniversary due to active engagement patterns and strict consent validation.",
+    "consent_status": {
+      "email": true,
+      "whatsapp": true,
+      "push": true
+    },
+    "fatigue_check": {
+      "messages_this_week": 1,
+      "within_limit": true
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[CONTEXT]
+Customer Name: {{customer_name}}
+Recipient Name: {{recipient_name}}
+Recipient Relationship: {{recipient_relationship}}
+Occasion: {{occasion}}
+Occasion Date: {{occasion_date}}
+Preferred Price Range: {{preferred_price_range}} AED
+Product Preferences: {{product_preferences}}
+Recommended Product Name: {{product_name}}
+Recommended Product SKU: {{product_sku}}
+
+[INSTRUCTIONS]
+Generate an elegant, high-end email campaign for this customer.
+Ensure it satisfies the following JSON format:
+{
+  "subject": "<Descriptive, luxury subject line>",
+  "body": "<Warm, elegant body paragraphs. Do not mention discounts or sales. Reference the recommended product naturally.>"
+}
+
+[FEW-SHOT EXAMPLE]
+Input:
+Customer Name: Amira
+Recipient Name: Mom
+Recipient Relationship: mother
+Occasion: Mother's Day
+Occasion Date: 2026-03-21
+Preferred Price Range: 350-500 AED
+Product Preferences: flowers, hampers
+Recommended Product Name: Royal Rose & Hamper Select
+Recommended Product SKU: ZUV-HAM-012
+
+Output:
+{
+  "subject": "Honoring the Queen of Your Heart This Mother's Day",
+  "body": "Dear Amira, some relationships transcend words, and a mother's love is surely among them. As Mother's Day approaches, we invite you to celebrate her with the elegance she deserves. Our hand-selected Royal Rose & Hamper Select is curated to convey deepest gratitude, featuring Zuvees' signature hand-picked flowers and gourmet treats. Let us deliver a moment she will cherish forever with our white-glove 60-minute service in Dubai."
+}

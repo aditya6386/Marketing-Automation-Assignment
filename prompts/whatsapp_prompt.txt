@@ -1,0 +1,39 @@
+[CONTEXT]
+Customer Name: {{customer_name}}
+Recipient Name: {{recipient_name}}
+Recipient Relationship: {{recipient_relationship}}
+Occasion: {{occasion}}
+Recommended Product Name: {{product_name}}
+Recommended Product SKU: {{product_sku}}
+
+[INSTRUCTIONS]
+Generate a WhatsApp campaign message in JSON format.
+It must follow these strict WhatsApp API constraints:
+1.  Must have no more than 3 template variables (formatted as {{1}}, {{2}}, {{3}}).
+    *   {{1}} must map to the Customer Name.
+    *   {{2}} must map to the Recipient Name or Relationship (e.g. "Mom").
+    *   {{3}} must map to the Recommended Product Name.
+2.  Total characters in template_body must be less than 1024.
+3.  Must include an opt-out footer.
+Ensure it satisfies the following JSON format:
+{
+  "template_body": "Hello {{1}}, make {{2}}'s day unforgettable with our exquisite {{3}} collection. Reply STOP to opt out.",
+  "variables": ["<customer_name>", "<recipient_name>", "<product_name>"],
+  "has_opt_out_footer": true
+}
+
+[FEW-SHOT EXAMPLE]
+Input:
+Customer Name: Amira
+Recipient Name: Mom
+Recipient Relationship: mother
+Occasion: Birthday
+Recommended Product Name: Artisanal Truffle Gift Box
+Recommended Product SKU: ZUV-CHO-004
+
+Output:
+{
+  "template_body": "Dear {{1}}, we know how special {{2}}'s upcoming birthday is. Mark the day with Zuvees' luxury {{3}}, delivered to her door in 60 minutes with video approval before dispatch. Reply STOP to unsubscribe.",
+  "variables": ["Amira", "Mom", "Artisanal Truffle Gift Box"],
+  "has_opt_out_footer": true
+}

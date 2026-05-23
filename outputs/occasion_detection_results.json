@@ -1,0 +1,982 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-01",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2025-09-16: 1993-06-01"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-001",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-05",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-156652) on 2025-06-05 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-07-31."
+    ],
+    "recipient_name": "Manager",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-001",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-19",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved birthday in profile on 2025-06-04: 1993-06-19"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-002",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-02",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-605806) on 2025-06-02 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Bob",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-003",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-975505) on 2025-06-06 for Eid.",
+      "Additional matching Eid order on 2025-09-25."
+    ],
+    "recipient_name": "Elena",
+    "recipient_relationship": "friend",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-005",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-963308) on 2025-06-07 for Eid.",
+      "Additional matching Eid order on 2026-03-05."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-006",
+    "occasion": "birthday",
+    "predicted_date": "2026-05-27",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-358207) on 2025-05-27 for occasion: 'birthday'."
+    ],
+    "recipient_name": "David",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-006",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-08",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2026-03-16: 1993-06-08"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-007",
+    "occasion": "anniversary",
+    "predicted_date": "2026-05-28",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2026-02-09: 2018-05-28"
+    ],
+    "recipient_name": "Habibi",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-007",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-10",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-481969) on 2025-06-10 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-04-16."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-008",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-303440) on 2025-06-01 for Eid.",
+      "Additional matching Eid order on 2025-07-16."
+    ],
+    "recipient_name": "Mom",
+    "recipient_relationship": "mother",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-008",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-20",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved birthday in profile on 2025-12-09: 1993-06-20"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-010",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-449636) on 2025-06-04 for Eid.",
+      "Additional matching Eid order on 2026-03-24."
+    ],
+    "recipient_name": "Yasmin",
+    "recipient_relationship": "sibling",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-010",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "low",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-118223) on 2025-06-07 for Eid."
+    ],
+    "recipient_name": "Omar",
+    "recipient_relationship": "friend",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-011",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-01",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2026-05-10: 1993-06-01"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-011",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-05",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-382795) on 2025-06-05 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Boss",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-013",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-188984) on 2025-06-04 for Eid.",
+      "Additional matching Eid order on 2025-07-01."
+    ],
+    "recipient_name": "Mother",
+    "recipient_relationship": "mother",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-013",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-15",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2026-01-18: 2018-06-15"
+    ],
+    "recipient_name": "John",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-014",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-03",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-720515) on 2025-06-03 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-015",
+    "occasion": "birthday",
+    "predicted_date": "2026-05-31",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-486473) on 2025-05-31 for occasion: 'birthday'.",
+      "Multiple orders (4) support this recurring event, including order on 2025-04-26."
+    ],
+    "recipient_name": "Boss",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-015",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-06",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-291134) on 2025-06-06 for occasion: 'birthday'.",
+      "Multiple orders (3) support this recurring event, including order on 2025-04-01."
+    ],
+    "recipient_name": "Leo",
+    "recipient_relationship": "child",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-017",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-06",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-623676) on 2025-06-06 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Alice",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-017",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-12",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-870883) on 2025-06-12 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Emma",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-017",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-19",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-150051) on 2025-06-19 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-07-16."
+    ],
+    "recipient_name": "Zayn",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-018",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-204917) on 2025-06-09 for Eid.",
+      "Additional matching Eid order on 2025-05-26."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-018",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-115208) on 2025-06-05 for Eid.",
+      "Additional matching Eid order on 2025-10-09."
+    ],
+    "recipient_name": "Zayn",
+    "recipient_relationship": "sibling",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-019",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-02",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-315651) on 2025-06-02 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Emma",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-019",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-16",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-114549) on 2025-06-16 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-09-11."
+    ],
+    "recipient_name": "Zayn",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-020",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "low",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-195189) on 2025-06-07 for Eid."
+    ],
+    "recipient_name": "Mother",
+    "recipient_relationship": "mother",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-020",
+    "occasion": "eid",
+    "predicted_date": "2026-06-16",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-542372) on 2025-06-16 for occasion: 'eid'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-06-12."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-021",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-04",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-354471) on 2025-06-04 for occasion: 'anniversary'.",
+      "Multiple orders (3) support this recurring event, including order on 2025-04-01."
+    ],
+    "recipient_name": "Zayn",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-022",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-18",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-925455) on 2025-06-18 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2026-04-05."
+    ],
+    "recipient_name": "Omar",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-022",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-25",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-800302) on 2025-06-25 for occasion: 'birthday'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-04-26."
+    ],
+    "recipient_name": "Bob",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-023",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-981578) on 2025-06-01 for Eid.",
+      "Additional matching Eid order on 2025-04-20."
+    ],
+    "recipient_name": "Brother",
+    "recipient_relationship": "sibling",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-023",
+    "occasion": "eid",
+    "predicted_date": "2026-06-24",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-445217) on 2025-06-24 for occasion: 'eid'.",
+      "Multiple orders (4) support this recurring event, including order on 2025-08-14."
+    ],
+    "recipient_name": "Mama",
+    "recipient_relationship": "mother",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-025",
+    "occasion": "anniversary",
+    "predicted_date": "2026-05-28",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-700727) on 2025-05-28 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2026-04-06."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-025",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-05",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-801534) on 2025-06-05 for occasion: 'birthday'.",
+      "Multiple orders (3) support this recurring event, including order on 2025-08-22."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-025",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-23",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-109818) on 2025-06-23 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Leo",
+    "recipient_relationship": "child",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-025",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-24",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-932685) on 2025-06-24 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Lucy",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-027",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-02",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved birthday in profile on 2026-03-04: 1993-06-02"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-028",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-606957) on 2025-06-01 for Eid.",
+      "Additional matching Eid order on 2025-08-01."
+    ],
+    "recipient_name": "Mother",
+    "recipient_relationship": "mother",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-028",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "low",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-732471) on 2025-06-06 for Eid."
+    ],
+    "recipient_name": "Elena",
+    "recipient_relationship": "friend",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-030",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-02",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-755584) on 2025-06-02 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2026-03-25."
+    ],
+    "recipient_name": "Mama",
+    "recipient_relationship": "mother",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-030",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-03",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-112439) on 2025-06-03 for occasion: 'birthday'.",
+      "Multiple orders (2) support this recurring event, including order on 2026-04-15."
+    ],
+    "recipient_name": "Bob",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-030",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-05",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-501557) on 2025-06-05 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-11-12."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-030",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-06",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-246347) on 2025-06-06 for occasion: 'birthday'.",
+      "Multiple orders (2) support this recurring event, including order on 2026-05-19."
+    ],
+    "recipient_name": "Emma",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-030",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-20",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-151014) on 2025-06-20 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Omar",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-031",
+    "occasion": "birthday",
+    "predicted_date": "2026-05-29",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-747033) on 2025-05-29 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Habibi",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-031",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-03",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2026-05-17: 2018-06-03"
+    ],
+    "recipient_name": "Sarah",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-031",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-25",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-480441) on 2025-06-25 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Manager",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-032",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-03",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-583507) on 2025-06-03 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-10-18."
+    ],
+    "recipient_name": "Faisal",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-032",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-04",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-894348) on 2025-06-04 for occasion: 'birthday'.",
+      "Multiple orders (3) support this recurring event, including order on 2025-06-01."
+    ],
+    "recipient_name": "Mother",
+    "recipient_relationship": "mother",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-033",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-856379) on 2025-06-02 for Eid.",
+      "Additional matching Eid order on 2025-07-28."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-034",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-19",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2025-12-21: 1993-06-19"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-035",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-01",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-220020) on 2025-06-01 for occasion: 'birthday'.",
+      "Multiple orders (2) support this recurring event, including order on 2026-03-24."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-035",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-05",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-461996) on 2025-06-05 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-035",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-06",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-680771) on 2025-06-06 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Habibi",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-035",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-07",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-996915) on 2025-06-07 for occasion: 'anniversary'.",
+      "Multiple orders (2) support this recurring event, including order on 2026-04-16."
+    ],
+    "recipient_name": "Zayn",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-037",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-03",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-302458) on 2025-06-03 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-037",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-04",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-572298) on 2025-06-04 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Boss",
+    "recipient_relationship": "colleague",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-038",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-236392) on 2025-06-01 for Eid.",
+      "Additional matching Eid order on 2025-07-27."
+    ],
+    "recipient_name": "Mom",
+    "recipient_relationship": "mother",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-038",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-225152) on 2025-06-06 for Eid.",
+      "Additional matching Eid order on 2025-08-04."
+    ],
+    "recipient_name": "Lucy",
+    "recipient_relationship": "friend",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-038",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "low",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-167853) on 2025-06-07 for Eid."
+    ],
+    "recipient_name": "Brother",
+    "recipient_relationship": "sibling",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-038",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-11",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved birthday in profile on 2025-05-26: 1993-06-11"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-040",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-01",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-201987) on 2025-06-01 for occasion: 'birthday'.",
+      "Multiple orders (3) support this recurring event, including order on 2025-05-15."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-042",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-01",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2026-03-16: 1993-06-01"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-042",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-15",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved birthday in profile on 2026-03-28: 1993-06-15"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-043",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-598424) on 2025-06-01 for Eid.",
+      "Additional matching Eid order on 2026-04-09."
+    ],
+    "recipient_name": "Mama",
+    "recipient_relationship": "mother",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-043",
+    "occasion": "eid",
+    "predicted_date": "2026-05-27",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred Hijri holiday Eid al-Adha which shifts by ~11 days annually.",
+      "Matched past order (ID: ORD-825846) on 2025-06-03 for Eid.",
+      "Additional matching Eid order on 2025-08-05."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "hijri"
+  },
+  {
+    "customer_id": "CUST-043",
+    "occasion": "eid",
+    "predicted_date": "2026-06-12",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-154644) on 2025-06-12 for occasion: 'eid'."
+    ],
+    "recipient_name": "Amit",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-045",
+    "occasion": "birthday",
+    "predicted_date": "2026-05-30",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-756883) on 2025-05-30 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Emma",
+    "recipient_relationship": "spouse",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-045",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-02",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-695748) on 2025-06-02 for occasion: 'birthday'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-07-09."
+    ],
+    "recipient_name": "Sister",
+    "recipient_relationship": "sibling",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-045",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-06",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-217466) on 2025-06-06 for occasion: 'anniversary'."
+    ],
+    "recipient_name": "Mom",
+    "recipient_relationship": "mother",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-045",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-06",
+    "confidence": "medium",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-385915) on 2025-06-06 for occasion: 'birthday'.",
+      "Multiple orders (2) support this recurring event, including order on 2025-11-16."
+    ],
+    "recipient_name": "Lucy",
+    "recipient_relationship": "friend",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-045",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-16",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved birthday in profile on 2025-12-02: 1990-06-16"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-045",
+    "occasion": "birthday",
+    "predicted_date": "2026-06-16",
+    "confidence": "low",
+    "evidence": [
+      "Inferred recurrence from past order (ID: ORD-731347) on 2025-06-16 for occasion: 'birthday'."
+    ],
+    "recipient_name": "Maya",
+    "recipient_relationship": "child",
+    "calendar_type": "gregorian"
+  },
+  {
+    "customer_id": "CUST-046",
+    "occasion": "anniversary",
+    "predicted_date": "2026-06-13",
+    "confidence": "high",
+    "evidence": [
+      "Explicitly saved anniversary in profile on 2025-12-19: 1993-06-13"
+    ],
+    "recipient_name": null,
+    "recipient_relationship": null,
+    "calendar_type": "gregorian"
+  }
+]

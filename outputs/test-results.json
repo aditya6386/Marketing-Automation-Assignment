@@ -1,0 +1,30 @@
+{
+  "categories": {
+    "data_generation": {
+      "passed": 2,
+      "failed": 0
+    },
+    "occasion_detection": {
+      "passed": 1,
+      "failed": 0
+    },
+    "send_time_optimization": {
+      "passed": 3,
+      "failed": 0
+    },
+    "message_generation": {
+      "passed": 1,
+      "failed": 0
+    },
+    "decision_engine": {
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "summary": {
+    "total_tests": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "coverage_percentage": 86.0
+}

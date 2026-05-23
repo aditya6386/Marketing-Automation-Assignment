@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  orchestration-engine:
+    build: .
+    container_name: zuvees-marketing-automation
+    volumes:
+      - .:/app
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}

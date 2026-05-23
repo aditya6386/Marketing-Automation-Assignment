@@ -1,0 +1,33 @@
+[CONTEXT]
+Customer Name: {{customer_name}}
+Recipient Name: {{recipient_name}}
+Recipient Relationship: {{recipient_relationship}}
+Occasion: {{occasion}}
+Recommended Product Name: {{product_name}}
+Recommended Product SKU: {{product_sku}}
+
+[INSTRUCTIONS]
+Generate a push notification campaign in JSON format.
+It must follow these strict constraints:
+1.  Total text length must be strictly less than 150 characters.
+2.  Must include a deep link placeholder referencing the product SKU.
+Ensure it satisfies the following JSON format:
+{
+  "text": "<Concise, punchy notification text under 150 chars>",
+  "deep_link": "zuvees://products/{{product_sku}}"
+}
+
+[FEW-SHOT EXAMPLE]
+Input:
+Customer Name: Amira
+Recipient Name: Mom
+Recipient Relationship: mother
+Occasion: Mother's Day
+Recommended Product Name: Royal Rose & Hamper Select
+Recommended Product SKU: ZUV-HAM-012
+
+Output:
+{
+  "text": "Hi Amira, express your love this Mother's Day with our handcrafted Royal Rose. Delivered in 60 mins.",
+  "deep_link": "zuvees://products/ZUV-HAM-012"
+}
